@@ -21,7 +21,7 @@ Desarrollador Full-Stack y Mobile enfocado en construir productos web, móviles 
 ### Desarrollador Full-Stack — [RinnoTec](https://rinnotec-landing.vercel.app) *(2025 – Presente · Tiempo completo)*
 Miembro de un equipo de ingeniería de 2 personas junto al líder técnico, construyendo y operando productos SaaS y móviles de extremo a extremo *(repositorios privados por ser productos comerciales)*:
 
-- **[RinnFac](https://rinnfac-web.vercel.app)** — *Plataforma SaaS de Facturación Electrónica e Inventario* (`Turborepo`, `TypeScript`, `Docker`, `SonarQube`)
+- **[RinnFac](https://rinnfac.rinnotec.com)** — *Plataforma SaaS de Facturación Electrónica e Inventario* (`Turborepo`, `TypeScript`, `Docker`, `SonarQube`)
   - Implementación de configuración de **firma electrónica**, módulo de facturación conectado a API (búsqueda por cédula, paginación y estados), control de acceso por roles (**RBAC**), paquete compartido de DTOs/tipos y estadísticas de inventario.
 - **[Flexo Admin (RinnoGymSys)](https://rinnogymsys-front.vercel.app)** — *Panel Administrativo SaaS para Gimnasios* (`React`, `TypeScript`, `Chakra UI`, `Supabase`, `React-PDF`)
   - Dashboard de métricas en tiempo real (tendencias de ingresos y check-ins), además de flujos completos de autenticación, recuperación y cambio de contraseña con verificación **OTP**.
